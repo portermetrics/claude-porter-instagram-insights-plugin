@@ -22,7 +22,8 @@
         "reach"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-instagram-insights-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-instagram-insights-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
