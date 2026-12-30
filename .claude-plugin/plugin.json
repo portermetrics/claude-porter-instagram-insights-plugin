@@ -1,7 +1,7 @@
 {
   "name": "porter-instagram-insights",
   "displayName": "Instagram Insights by Porter Metrics",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "LicenseRef-Proprietary",
   "description": "Use Instagram Insights to compare reach, saves and engagement across Reels and posts. Find formats worth repeating and show the posts behind each result.",
   "author": {
